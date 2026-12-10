@@ -660,10 +660,10 @@ export default function Home() {
   };
 
   const suggestedQuestions = [
-    'What are the key concepts in my uploaded materials?',
-    'Summarize the main points from my documents',
-    'Help me understand the frameworks discussed',
-    'What are the practical applications mentioned?',
+    'What is due next in this course, and how is it graded?',
+    'Quiz me: ask me 3 questions on my latest session slides',
+    'Explain the main framework in my slides in plain English',
+    'Give me 3 sharp talking points I can raise in class',
   ];
 
   const searchScope = scopeLabel(selectedDocIds, documents.map((d) => d.id), documentsLoaded);
@@ -864,7 +864,7 @@ export default function Home() {
               <Menu className="w-5 h-5 text-slate-600" />
             </button>
             <div className="flex-1">
-              <h1 className="text-xl font-semibold text-slate-800">MBA Copilot</h1>
+              <h1 className="text-xl font-semibold text-slate-800">Leo&apos;s MBA Copilot</h1>
               <div className="flex items-center gap-3">
                 <p className="text-sm text-slate-500 hidden sm:block">
                   Searching {searchScope}
@@ -921,11 +921,11 @@ export default function Home() {
               <div className="max-w-2xl mx-auto text-center py-8 sm:py-12">
                 <Sparkles className="w-12 h-12 mx-auto mb-4 text-columbia-500" />
                 <h2 className="text-2xl font-semibold text-slate-800 mb-2">
-                  Welcome to MBA Copilot
+                  Welcome to Leo&apos;s MBA Copilot
                 </h2>
                 <p className="text-slate-600 mb-8">
-                  Upload your course materials and ask questions. I&apos;ll help you understand
-                  concepts, summarize readings, and prepare for discussions.
+                  Your CBS study partner: ask about deadlines, get quizzed on the slides,
+                  and prep talking points for class. Every answer cites its source.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {suggestedQuestions.map((q, i) => (
